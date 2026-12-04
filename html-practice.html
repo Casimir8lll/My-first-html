@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Practice Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 0 16px; }
+    header, footer { text-align: center; background: #f0f0f0; padding: 10px; }
+    nav a { margin: 0 8px; }
+    section { border-bottom: 1px solid #ccc; padding: 10px 0; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #333; padding: 8px; text-align: left; }
+    caption { font-weight: bold; margin-bottom: 6px; }
+    fieldset { margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+
+  <!-- 5. SEMANTIC TAGS: header, nav, main, section, article, aside, figure, footer -->
+  <header id="top">
+    <h1>My HTML Practice Page</h1>
+
+    <!-- 2. INTERNAL LINKING: href="#name" jumps to the element with id="name" -->
+    <nav>
+      <a href="#lists">Lists</a>
+      <a href="#form">Form</a>
+      <a href="#table">Table</a>
+      <a href="#semantic">Semantic Tags</a>
+      <a href="#characters">Characters</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. LISTS -->
+    <section id="lists">
+      <h2>HTML Lists</h2>
+
+      <h3>Ordered List (ol): Steps to Make a Web Page</h3>
+      <ol>
+        <li>Open a text editor</li>
+        <li>Write the HTML code</li>
+        <li>Save the file with a .html extension</li>
+        <li>Open the file in a browser</li>
+      </ol>
+
+      <h3>Unordered List (ul): Web Technologies</h3>
+      <ul>
+        <li>HTML
+          <!-- Nested list -->
+          <ul>
+            <li>Elements</li>
+            <li>Attributes</li>
+          </ul>
+        </li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+
+    <!-- 3. FORMS -->
+    <section id="form">
+      <h2>Registration Form</h2>
+      <!-- This practice form has no server. Submitting it only reloads the page. -->
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <p>
+            <label for="fullname">Full name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+          </p>
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+          </p>
+          <p>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" minlength="8" required>
+          </p>
+          <p>
+            <label for="dob">Date of birth:</label>
+            <input type="date" id="dob" name="dob">
+          </p>
+          <p>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone">
+          </p>
+          <p>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1" max="120">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="male"> Male</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Hobbies</legend>
+          <label><input type="checkbox" name="hobby" value="reading"> Reading</label>
+          <label><input type="checkbox" name="hobby" value="music"> Music</label>
+          <label><input type="checkbox" name="hobby" value="sports"> Sports</label>
+        </fieldset>
+
+        <p>
+          <label for="course">Course:</label>
+          <select id="course" name="course">
+            <option value="">-- Select --</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+          </select>
+        </p>
+        <p>
+          <label for="color">Favorite color:</label>
+          <input type="color" id="color" name="color">
+        </p>
+        <p>
+          <label for="photo">Upload a photo:</label>
+          <input type="file" id="photo" name="photo" accept="image/*">
+        </p>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="4" cols="40"></textarea>
+        </p>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+
+    <!-- 4. TABLES -->
+    <section id="table">
+      <h2>HTML Table</h2>
+      <table>
+        <caption>Student Results</caption>
+        <thead>
+          <tr>
+            <th rowspan="2">Name</th>
+            <th colspan="2">Scores</th>
+          </tr>
+          <tr>
+            <th>HTML</th>
+            <th>CSS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Student A</td>
+            <td>85</td>
+            <td>78</td>
+          </tr>
+          <tr>
+            <td>Student B</td>
+            <td>92</td>
+            <td>88</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th>Average</th>
+            <td>88.5</td>
+            <td>83</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+
+    <!-- 5. SEMANTIC TAGS -->
+    <section id="semantic">
+      <h2>Semantic Tags</h2>
+
+      <article>
+        <h3>What Are Semantic Tags?</h3>
+        <p>Semantic tags <mark>describe the meaning</mark> of their content.</p>
+        <p>Published on <time datetime="2026-11-30">November 30, 2026</time></p>
+      </article>
+
+      <aside>
+        <p><strong>Tip:</strong> Semantic tags help screen readers and search engines.</p>
+      </aside>
+
+      <figure>
+        <pre><code>&lt;article&gt;Content here&lt;/article&gt;</code></pre>
+        <figcaption>Figure 1: An example of a semantic tag</figcaption>
+      </figure>
+
+      <details>
+        <summary>Click to see more semantic tags</summary>
+        <p>header, nav, main, section, article, aside, figure, footer</p>
+      </details>
+
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+
+    <!-- 6. HTML CHARACTERS (ENTITIES) -->
+    <section id="characters">
+      <h2>HTML Characters (Entities)</h2>
+      <table>
+        <thead>
+          <tr><th>Result</th><th>Code</th><th>Description</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>&lt;</td><td>&amp;lt;</td><td>Less than</td></tr>
+          <tr><td>&gt;</td><td>&amp;gt;</td><td>Greater than</td></tr>
+          <tr><td>&amp;</td><td>&amp;amp;</td><td>Ampersand</td></tr>
+          <tr><td>&quot;</td><td>&amp;quot;</td><td>Double quote</td></tr>
+          <tr><td>&apos;</td><td>&amp;apos;</td><td>Apostrophe</td></tr>
+          <tr><td>A&nbsp;B</td><td>&amp;nbsp;</td><td>Non-breaking space</td></tr>
+          <tr><td>&copy;</td><td>&amp;copy;</td><td>Copyright</td></tr>
+          <tr><td>&reg;</td><td>&amp;reg;</td><td>Registered</td></tr>
+          <tr><td>&trade;</td><td>&amp;trade;</td><td>Trademark</td></tr>
+          <tr><td>&euro;</td><td>&amp;euro;</td><td>Euro</td></tr>
+          <tr><td>&pound;</td><td>&amp;pound;</td><td>Pound</td></tr>
+          <tr><td>&deg;</td><td>&amp;deg;</td><td>Degree</td></tr>
+          <tr><td>&hearts;</td><td>&amp;hearts;</td><td>Heart</td></tr>
+          <tr><td>&rarr;</td><td>&amp;rarr;</td><td>Right arrow</td></tr>
+        </tbody>
+      </table>
+
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My HTML Practice Page</p>
+  </footer>
+
+</body>
+</html>
